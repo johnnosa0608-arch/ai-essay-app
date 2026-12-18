@@ -1,0 +1,6 @@
+{
+  "name": "Folio Critique",
+  "description": "An editorial essay critique workbench with rubric scoring, inline passage annotations, and revision suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
